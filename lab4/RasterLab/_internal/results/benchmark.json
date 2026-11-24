@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "seed": 410,
+    "timer": "perf_counter_ns",
+    "line_count": 100000,
+    "circle_count": 50000,
+    "timing": "Only raster generation; random input and clearing excluded. One cumulative run per count series."
+  },
+  "results": [
+    {
+      "series": "count",
+      "method": "Пошаговый",
+      "count": 10000,
+      "length": 64,
+      "seconds": 0.2954271
+    },
+    {
+      "series": "count",
+      "method": "Пошаговый",
+      "count": 50000,
+      "length": 64,
+      "seconds": 1.4419357
+    },
+    {
+      "series": "count",
+      "method": "Пошаговый",
+      "count": 100000,
+      "length": 64,
+      "seconds": 2.8780613
+    },
+    {
+      "series": "count",
+      "method": "ЦДА",
+      "count": 10000,
+      "length": 64,
+      "seconds": 0.25864
+    },
+    {
+      "series": "count",
+      "method": "ЦДА",
+      "count": 50000,
+      "length": 64,
+      "seconds": 1.3492188
+    },
+    {
+      "series": "count",
+      "method": "ЦДА",
+      "count": 100000,
+      "length": 64,
+      "seconds": 2.7461497
+    },
+    {
+      "series": "count",
+      "method": "Брезенхем — отрезок",
+      "count": 10000,
+      "length": 64,
+      "seconds": 0.2137025
+    },
+    {
+      "series": "count",
+      "method": "Брезенхем — отрезок",
+      "count": 50000,
+      "length": 64,
+      "seconds": 1.1903993
+    },
+    {
+      "series": "count",
+      "method": "Брезенхем — отрезок",
+      "count": 100000,
+      "length": 64,
+      "seconds": 2.3915388
+    },
+    {
+      "series": "count",
+      "method": "Ву — сглаживание",
+      "count": 10000,
+      "length": 64,
+      "seconds": 0.7181892
+    },
+    {
+      "series": "count",
+      "method": "Ву — сглаживание",
+      "count": 50000,
+      "length": 64,
+      "seconds": 3.3314546
+    },
+    {
+      "series": "count",
+      "method": "Ву — сглаживание",
+      "count": 100000,
+      "length": 64,
+      "seconds": 6.4457245
+    },
+    {
+      "series": "count",
+      "method": "Кастл—Питвей — отрезок",
+      "count": 10000,
+      "length": 64,
+      "seconds": 0.3400822
+    },
+    {
+      "series": "count",
+      "method": "Кастл—Питвей — отрезок",
+      "count": 50000,
+      "length": 64,
+      "seconds": 1.6366849
+    },
+    {
+      "series": "count",
+      "method": "Кастл—Питвей — отрезок",
+      "count": 100000,
+      "length": 64,
+      "seconds": 3.2939045
+    },
+    {
+      "series": "circles",
+      "method": "Брезенхем — окружность",
+      "count": 50000,
+      "length": 96,
+      "seconds": 6.9830061
+    },
+    {
+      "series": "length",
+      "method": "Пошаговый",
+      "count": 10000,
+      "length": 8,
+      "seconds": 0.0511657
+    },
+    {
+      "series": "length",
+      "method": "ЦДА",
+      "count": 10000,
+      "length": 8,
+      "seconds": 0.0512706
+    },
+    {
+      "series": "length",
+      "method": "Брезенхем — отрезок",
+      "count": 10000,
+      "length": 8,
+      "seconds": 0.0457203
+    },
+    {
+      "series": "length",
+      "method": "Ву — сглаживание",
+      "count": 10000,
+      "length": 8,
+      "seconds": 0.1317149
+    },
+    {
+      "series": "length",
+      "method": "Кастл—Питвей — отрезок",
+      "count": 10000,
+      "length": 8,
+      "seconds": 0.05946
+    },
+    {
+      "series": "length",
+      "method": "Пошаговый",
+      "count": 10000,
+      "length": 32,
+      "seconds": 0.1607011
+    },
+    {
+      "series": "length",
+      "method": "ЦДА",
+      "count": 10000,
+      "length": 32,
+      "seconds": 0.141909
+    },
+    {
+      "series": "length",
+      "method": "Брезенхем — отрезок",
+      "count": 10000,
+      "length": 32,
+      "seconds": 0.1242006
+    },
+    {
+      "series": "length",
+      "method": "Ву — сглаживание",
+      "count": 10000,
+      "length": 32,
+      "seconds": 0.3249282
+    },
+    {
+      "series": "length",
+      "method": "Кастл—Питвей — отрезок",
+      "count": 10000,
+      "length": 32,
+      "seconds": 0.162304
+    },
+    {
+      "series": "length",
+      "method": "Пошаговый",
+      "count": 10000,
+      "length": 128,
+      "seconds": 0.6167454
+    },
+    {
+      "series": "length",
+      "method": "ЦДА",
+      "count": 10000,
+      "length": 128,
+      "seconds": 0.5950377
+    },
+    {
+      "series": "length",
+      "method": "Брезенхем — отрезок",
+      "count": 10000,
+      "length": 128,
+      "seconds": 0.4999308
+    },
+    {
+      "series": "length",
+      "method": "Ву — сглаживание",
+      "count": 10000,
+      "length": 128,
+      "seconds": 1.2437717
+    },
+    {
+      "series": "length",
+      "method": "Кастл—Питвей — отрезок",
+      "count": 10000,
+      "length": 128,
+      "seconds": 0.6310366
+    }
+  ]
+}

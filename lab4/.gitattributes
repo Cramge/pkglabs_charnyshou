@@ -1,0 +1,4 @@
+* text=auto eol=lf
+RasterLab/** -text -diff
+*.exe binary
+*.docx binary
