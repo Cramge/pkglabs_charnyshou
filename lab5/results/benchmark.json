@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "python": "3.14.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "seed": 510,
+    "queries": 12,
+    "timing": "quadtree query plus exact clipping; excludes build, generation and rendering"
+  },
+  "spatial": [
+    {
+      "count": 500000,
+      "extent": 2000,
+      "density": 0.03125,
+      "depth": 0,
+      "build_s": 0.32948379998560995,
+      "query_clip_ms": 401.55388334339176,
+      "tested": 500000.0,
+      "candidates": 1994.3333333333333,
+      "visible": 1990.0
+    },
+    {
+      "count": 500000,
+      "extent": 2000,
+      "density": 0.03125,
+      "depth": 4,
+      "build_s": 1.5932510000420734,
+      "query_clip_ms": 18.042266679306824,
+      "tested": 14309.5,
+      "candidates": 1994.3333333333333,
+      "visible": 1990.0
+    },
+    {
+      "count": 500000,
+      "extent": 2000,
+      "density": 0.03125,
+      "depth": 7,
+      "build_s": 3.196824299986474,
+      "query_clip_ms": 14.395875002567967,
+      "tested": 10031.75,
+      "candidates": 1994.3333333333333,
+      "visible": 1990.0
+    },
+    {
+      "count": 500000,
+      "extent": 2000,
+      "density": 0.03125,
+      "depth": 10,
+      "build_s": 2.8581176000880077,
+      "query_clip_ms": 12.836266667970145,
+      "tested": 10031.75,
+      "candidates": 1994.3333333333333,
+      "visible": 1990.0
+    },
+    {
+      "count": 500000,
+      "extent": 6000,
+      "density": 0.003472222222222222,
+      "depth": 0,
+      "build_s": 0.3812767999479547,
+      "query_clip_ms": 393.9166249959574,
+      "tested": 500000.0,
+      "candidates": 223.0,
+      "visible": 222.41666666666666
+    },
+    {
+      "count": 500000,
+      "extent": 6000,
+      "density": 0.003472222222222222,
+      "depth": 4,
+      "build_s": 1.5816894000163302,
+      "query_clip_ms": 4.7529500152450055,
+      "tested": 4744.25,
+      "candidates": 223.0,
+      "visible": 222.41666666666666
+    },
+    {
+      "count": 500000,
+      "extent": 6000,
+      "density": 0.003472222222222222,
+      "depth": 7,
+      "build_s": 2.993400000035763,
+      "query_clip_ms": 2.440050021201993,
+      "tested": 2525.4166666666665,
+      "candidates": 223.0,
+      "visible": 222.41666666666666
+    },
+    {
+      "count": 500000,
+      "extent": 6000,
+      "density": 0.003472222222222222,
+      "depth": 10,
+      "build_s": 3.032693999935873,
+      "query_clip_ms": 2.4521583303188286,
+      "tested": 2525.4166666666665,
+      "candidates": 223.0,
+      "visible": 222.41666666666666
+    },
+    {
+      "count": 500000,
+      "extent": 12000,
+      "density": 0.0008680555555555555,
+      "depth": 0,
+      "build_s": 0.3592118000378832,
+      "query_clip_ms": 390.9865000168793,
+      "tested": 500000.0,
+      "candidates": 62.166666666666664,
+      "visible": 61.916666666666664
+    },
+    {
+      "count": 500000,
+      "extent": 12000,
+      "density": 0.0008680555555555555,
+      "depth": 4,
+      "build_s": 1.592937899986282,
+      "query_clip_ms": 2.923166650968293,
+      "tested": 3266.5,
+      "candidates": 62.166666666666664,
+      "visible": 61.916666666666664
+    },
+    {
+      "count": 500000,
+      "extent": 12000,
+      "density": 0.0008680555555555555,
+      "depth": 7,
+      "build_s": 3.048854499938898,
+      "query_clip_ms": 1.1230583380286892,
+      "tested": 1202.4166666666667,
+      "candidates": 62.166666666666664,
+      "visible": 61.916666666666664
+    },
+    {
+      "count": 500000,
+      "extent": 12000,
+      "density": 0.0008680555555555555,
+      "depth": 10,
+      "build_s": 3.1417518999660388,
+      "query_clip_ms": 1.2115416563271235,
+      "tested": 1202.4166666666667,
+      "candidates": 62.166666666666664,
+      "visible": 61.916666666666664
+    }
+  ],
+  "operations": [
+    {
+      "method": "Сазерленд—Коэн",
+      "count": 10000,
+      "visible": 1010,
+      "seconds": 0.014186699991114438,
+      "multiplications": 228,
+      "divisions": 228,
+      "iterations": 10228
+    },
+    {
+      "method": "Сайрус—Бек",
+      "count": 10000,
+      "visible": 1010,
+      "seconds": 0.024202400003559887,
+      "multiplications": 94212,
+      "divisions": 22543,
+      "iterations": 22543
+    }
+  ]
+}

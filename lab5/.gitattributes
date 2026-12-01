@@ -1,0 +1,4 @@
+* text=auto eol=lf
+ClipLab/** -text -diff
+*.exe binary
+*.docx binary
